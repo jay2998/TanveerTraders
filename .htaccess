@@ -1,0 +1,92 @@
+# Tanveer Traders — WordPress + performance rules.
+# Place this file in the web root (next to wp-content/), i.e. public_html
+# on InfinityFree.
+#
+# InfinityFree safety: every optional module block is wrapped in <IfModule>,
+# so the file still loads when a module is missing (no 500 errors), and no
+# php_value / php_flag / mod_headers directives are used — those are the
+# usual cause of 500s on free hosting. If a 500 ever appears, delete this
+# file and WordPress falls back to its own default rules.
+
+# --------------------------------------------------------------------------
+# 1. Gzip compression (mod_deflate)
+# --------------------------------------------------------------------------
+<IfModule mod_deflate.c>
+	AddOutputFilterByType DEFLATE text/plain
+	AddOutputFilterByType DEFLATE text/html
+	AddOutputFilterByType DEFLATE text/css
+	AddOutputFilterByType DEFLATE text/javascript
+	AddOutputFilterByType DEFLATE application/javascript
+	AddOutputFilterByType DEFLATE application/x-javascript
+	AddOutputFilterByType DEFLATE application/json
+	AddOutputFilterByType DEFLATE application/xml
+	AddOutputFilterByType DEFLATE text/xml
+	AddOutputFilterByType DEFLATE image/svg+xml
+	AddOutputFilterByType DEFLATE font/ttf
+	AddOutputFilterByType DEFLATE font/woff
+	AddOutputFilterByType DEFLATE font/woff2
+	AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+	AddOutputFilterByType DEFLATE application/font-woff2
+</IfModule>
+
+# --------------------------------------------------------------------------
+# 2. Browser caching (mod_expires)
+#    HTML/JSON/XML are revalidated on every visit; static assets are cached
+#    long-term (files are versioned by URL when they change).
+# --------------------------------------------------------------------------
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresDefault "access plus 1 month"
+
+	ExpiresByType text/html "access plus 0 seconds"
+	ExpiresByType application/xhtml+xml "access plus 0 seconds"
+	ExpiresByType application/json "access plus 0 seconds"
+	ExpiresByType application/xml "access plus 0 seconds"
+	ExpiresByType text/xml "access plus 0 seconds"
+
+	ExpiresByType text/css "access plus 1 year"
+	ExpiresByType application/javascript "access plus 1 year"
+	ExpiresByType text/javascript "access plus 1 year"
+
+	ExpiresByType image/jpeg "access plus 6 months"
+	ExpiresByType image/png "access plus 6 months"
+	ExpiresByType image/webp "access plus 6 months"
+	ExpiresByType image/gif "access plus 6 months"
+	ExpiresByType image/avif "access plus 6 months"
+	ExpiresByType image/svg+xml "access plus 6 months"
+	ExpiresByType image/x-icon "access plus 6 months"
+
+	ExpiresByType font/ttf "access plus 1 year"
+	ExpiresByType font/woff "access plus 1 year"
+	ExpiresByType font/woff2 "access plus 1 year"
+	ExpiresByType application/font-woff "access plus 1 year"
+	ExpiresByType application/font-woff2 "access plus 1 year"
+	ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
+
+	ExpiresByType video/mp4 "access plus 6 months"
+	ExpiresByType video/webm "access plus 6 months"
+	ExpiresByType audio/mpeg "access plus 6 months"
+	ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+
+# --------------------------------------------------------------------------
+# 0. Force HTTPS (redirect http to https)
+# --------------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# --------------------------------------------------------------------------
+# 3. WordPress permalinks (the rules core writes for Settings → Permalinks)
+# --------------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>

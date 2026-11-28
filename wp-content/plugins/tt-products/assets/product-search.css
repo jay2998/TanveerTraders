@@ -1,0 +1,111 @@
+/*
+ * TT Products — live search panel styles (attached to the header search form).
+ */
+
+.tt-live {
+	position: relative;
+	width: 100%;
+}
+
+.tt-live .tt-searchform {
+	width: 100%;
+}
+
+.tt-live__panel {
+	position: absolute;
+	inset-inline: 0;
+	top: calc(100% + 0.4rem);
+	z-index: 90;
+	padding: 0.75rem;
+	background: #fff;
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(8, 38, 90, 0.06), 0 14px 34px rgba(8, 38, 90, 0.16);
+	text-align: start;
+}
+
+.tt-live__panel[hidden] {
+	display: none;
+}
+
+.tt-live__cat-label {
+	display: block;
+	margin-bottom: 0.25rem;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--tt-muted, #5d6b80);
+}
+
+.tt-live__cat {
+	width: 100%;
+	margin-bottom: 0.5rem;
+	padding: 0.45rem 0.6rem;
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 8px;
+	background: var(--tt-bg, #f4f7fc);
+	font-size: 0.88rem;
+}
+
+.tt-live__status {
+	margin: 0 0 0.4rem;
+	font-size: 0.82rem;
+	color: var(--tt-muted, #5d6b80);
+}
+
+.tt-live__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	max-height: 50vh;
+	overflow-y: auto;
+}
+
+.tt-live__list li {
+	margin: 0;
+}
+
+.tt-live__item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6rem;
+	padding: 0.5rem 0.4rem;
+	border-radius: 8px;
+	text-decoration: none;
+	color: var(--tt-text, #172233);
+	font-size: 0.9rem;
+}
+
+.tt-live__item:hover,
+.tt-live__item:focus {
+	background: var(--tt-blue-50, #f3f8ff);
+	color: var(--tt-blue-900, #08265a);
+}
+
+.tt-live__item-title {
+	flex: 1 1 auto;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tt-live__all {
+	display: block;
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--tt-border, #dbe4f0);
+	font-size: 0.85rem;
+	font-weight: 700;
+	text-align: center;
+	color: var(--tt-blue-700, #0f56b8);
+	text-decoration: none;
+}
+
+/* Fallback link when the REST API is blocked on the host. */
+.tt-live__fallback {
+	color: var(--tt-blue-700, #0f56b8);
+	font-weight: 700;
+	text-underline-offset: 2px;
+}

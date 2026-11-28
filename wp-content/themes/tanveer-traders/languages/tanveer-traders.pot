@@ -1,0 +1,427 @@
+# Copyright (C) 2026 Tanveer Traders
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tanveer Traders 1.0.0\n"
+"Report-Msgid-Bugs-To: https://tanveertraders.pk/\n"
+"Last-Translator: Tanveer Traders\n"
+"Language-Team: LANGUAGE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tt i18n-extract\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tanveer-traders\n"
+
+#: 404.php:14
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:16
+msgid "The page you are looking for has moved or does not exist. Search for the part or service you need:"
+msgstr ""
+
+#: 404.php:22
+#: front-page.php:338
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: 404.php:23
+msgid "Back to Home"
+msgstr ""
+
+#: 404.php:25
+msgid "Spare Parts"
+msgstr ""
+
+#: 404.php:31
+msgid "Popular pages"
+msgstr ""
+
+#: 404.php:34
+msgid "Home"
+msgstr ""
+
+#: 404.php:35
+msgid "Repairing services"
+msgstr ""
+
+#: 404.php:36
+msgid "Spare parts"
+msgstr ""
+
+#: archive-product.php:16
+msgid "All Products"
+msgstr ""
+
+#: archive-product.php:19
+msgid "Back to home"
+msgstr ""
+
+#: archive-product.php:33
+#: search.php:72
+msgid "View details"
+msgstr ""
+
+#: archive-product.php:40
+msgid "No products found"
+msgstr ""
+
+#: archive-product.php:45
+msgid "Call us on %s and we will source the part for you."
+msgstr ""
+
+#: footer.php:105
+msgid "Quick contact"
+msgstr ""
+
+#: footer.php:35
+msgid "Opening hours"
+msgstr ""
+
+#: footer.php:50
+msgid "Quick Links"
+msgstr ""
+
+#: footer.php:73
+msgid "Contact"
+msgstr ""
+
+#: footer.php:79
+#: footer.php:112
+msgid "WhatsApp"
+msgstr ""
+
+#: footer.php:84
+msgid "View on Google Maps"
+msgstr ""
+
+#: footer.php:96
+msgid "All rights reserved."
+msgstr ""
+
+#: footer.php:97
+msgid "AC • Refrigeration • Electrical • Home Appliance"
+msgstr ""
+
+#: front-page.php:102
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: front-page.php:134
+msgid "Featured Products"
+msgstr ""
+
+#: front-page.php:135
+msgid "Fresh stock for you"
+msgstr ""
+
+#: front-page.php:138
+msgid "View all products"
+msgstr ""
+
+#: front-page.php:151
+msgid "Repairing Services"
+msgstr ""
+
+#: front-page.php:152
+msgid "Nine services, one call"
+msgstr ""
+
+#: front-page.php:153
+msgid "Book any service on WhatsApp — we reply with timing and charges."
+msgstr ""
+
+#: front-page.php:164
+msgid "Book Service"
+msgstr ""
+
+#: front-page.php:177
+msgid "View all services"
+msgstr ""
+
+#: front-page.php:190
+msgid "Appliance broken? We come to you and fix it."
+msgstr ""
+
+#: front-page.php:191
+msgid "AC, fridge, washing machine, microwave, dispenser and geyser repairs — quoted before the work starts."
+msgstr ""
+
+#: front-page.php:194
+msgid "Book a Repair"
+msgstr ""
+
+#: front-page.php:205
+msgid "Why Choose Us"
+msgstr ""
+
+#: front-page.php:206
+msgid "Parts you can trust, service you can verify"
+msgstr ""
+
+#: front-page.php:213
+msgid "Genuine & compatible parts"
+msgstr ""
+
+#: front-page.php:214
+msgid "Original and tested compatible spares for every major brand."
+msgstr ""
+
+#: front-page.php:22
+#: functions.php:1492
+msgid "Spare Parts & Repairing Services"
+msgstr ""
+
+#: front-page.php:220
+msgid "Fair, upfront prices"
+msgstr ""
+
+#: front-page.php:221
+msgid "You get the price before the work starts — no surprises afterwards."
+msgstr ""
+
+#: front-page.php:227
+msgid "Experienced technicians"
+msgstr ""
+
+#: front-page.php:228
+msgid "Years of hands-on repair work on AC, refrigerators and appliances."
+msgstr ""
+
+#: front-page.php:234
+msgid "On-site service"
+msgstr ""
+
+#: front-page.php:235
+msgid "We come to your home or shop and diagnose the fault in front of you."
+msgstr ""
+
+#: front-page.php:241
+msgid "All major brands"
+msgstr ""
+
+#: front-page.php:242
+msgid "Dawlance, Haier, Orient, Pel, Kenwood, Gree, Midea, Panasonic and more."
+msgstr ""
+
+#: front-page.php:248
+msgid "Fast WhatsApp replies"
+msgstr ""
+
+#: front-page.php:249
+msgid "Send a photo of the part and get price and availability quickly."
+msgstr ""
+
+#: front-page.php:26
+msgid "Air conditioner, refrigerator, electrical and home appliance spare parts — plus honest, on-site repairing services by experienced technicians."
+msgstr ""
+
+#: front-page.php:266
+msgid "Proof, not promises"
+msgstr ""
+
+#: front-page.php:267
+msgid "What we can stand behind"
+msgstr ""
+
+#: front-page.php:303
+msgid "Find Us"
+msgstr ""
+
+#: front-page.php:304
+msgid "Our shop on the map"
+msgstr ""
+
+#: front-page.php:31
+msgid "WhatsApp Us"
+msgstr ""
+
+#: front-page.php:312
+msgid "Map to Tanveer Traders"
+msgstr ""
+
+#: front-page.php:322
+msgid "Open in Google Maps"
+msgstr ""
+
+#: front-page.php:333
+msgid "Need a part or a technician today?"
+msgstr ""
+
+#: front-page.php:334
+msgid "Send us the model number or a photo — we reply with price and availability."
+msgstr ""
+
+#: front-page.php:34
+msgid "Browse Parts"
+msgstr ""
+
+#: front-page.php:37
+msgid "Genuine spare parts"
+msgstr ""
+
+#: front-page.php:38
+msgid "On-site repairing"
+msgstr ""
+
+#: front-page.php:39
+msgid "Fair, upfront estimates"
+msgstr ""
+
+#: front-page.php:48
+msgid "Shop by Category"
+msgstr ""
+
+#: front-page.php:49
+msgid "Find the part you need"
+msgstr ""
+
+#: front-page.php:50
+msgid "Seven categories covering every appliance we stock."
+msgstr ""
+
+#: functions.php:1091
+msgid "Products"
+msgstr ""
+
+#: functions.php:1315
+msgid "Search results for \"%s\" - spare parts and repairing services at Tanveer Traders."
+msgstr ""
+
+#: functions.php:160
+msgid "Footer Widgets"
+msgstr ""
+
+#: functions.php:162
+msgid "Shown in the footer when active."
+msgstr ""
+
+#: functions.php:457
+msgid "Language"
+msgstr ""
+
+#: functions.php:568
+msgid "Home page"
+msgstr ""
+
+#: functions.php:569
+msgid "Picture behind the welcome text on the home page."
+msgstr ""
+
+#: functions.php:587
+msgid "Hero background photo"
+msgstr ""
+
+#: functions.php:588
+msgid "Shown behind the welcome text with a dark overlay so the text stays readable. Upload your own picture to replace the bundled workshop photo."
+msgstr ""
+
+#: functions.php:85
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:86
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:920
+msgid "Search for:"
+msgstr ""
+
+#: functions.php:922
+msgid "Search spare parts & services"
+msgstr ""
+
+#: functions.php:923
+msgid "Search"
+msgstr ""
+
+#: header.php:23
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:83
+msgid "Primary"
+msgstr ""
+
+#: header.php:99
+msgid "Menu"
+msgstr ""
+
+#: index.php:24
+msgid "Latest Posts"
+msgstr ""
+
+#: index.php:53
+msgid "Read more"
+msgstr ""
+
+#: index.php:58
+msgid "Posts"
+msgstr ""
+
+#: index.php:64
+msgid "Nothing found"
+msgstr ""
+
+#: index.php:65
+msgid "Try a different search term."
+msgstr ""
+
+#: page.php:32
+msgid "Pages:"
+msgstr ""
+
+#: search.php:24
+msgid "Search results for: %s"
+msgstr ""
+
+#: search.php:33
+msgid "%s result found"
+msgid_plural "%s results found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: search.php:77
+msgid "Search results"
+msgstr ""
+
+#: search.php:84
+msgid "No results matched your search."
+msgstr ""
+
+#: search.php:85
+msgid "Check the spelling, or try one of the popular searches below."
+msgstr ""
+
+#: search.php:88
+msgid "AC gas"
+msgstr ""
+
+#: search.php:89
+msgid "Refrigerator"
+msgstr ""
+
+#: search.php:90
+msgid "Thermostat"
+msgstr ""
+
+#: search.php:91
+msgid "PCB"
+msgstr ""
+
+#: single-product.php:34
+msgid "Back to all spare parts"
+msgstr ""
+
+#: taxonomy-product_cat.php:24
+msgid "All products"
+msgstr ""
+
+#: taxonomy-product_cat.php:33
+msgid "Products in this category will appear here."
+msgstr ""
+
