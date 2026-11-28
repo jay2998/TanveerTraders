@@ -1,0 +1,96 @@
+/*
+ * TT Products — fixed WhatsApp button.
+ * Bottom-right in LTR, bottom-left in RTL (logical properties).
+ * Pulses gently so it is noticed without being annoying.
+ */
+
+.tt-float-wa {
+	position: fixed;
+	inset-inline-end: 1.1rem;
+	bottom: 1.1rem;
+	z-index: 95;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 58px;
+	height: 58px;
+	border-radius: 50%;
+	background: #25d366;
+	color: #fff;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+	transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.tt-float-wa:hover,
+.tt-float-wa:focus {
+	background: #1ebe5b;
+	color: #fff;
+	transform: scale(1.06);
+}
+
+/* Keep it above the theme's mobile call bar. */
+@media (max-width: 899px) {
+	.tt-float-wa {
+		bottom: 4.4rem;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.tt-float-wa::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		border-radius: 50%;
+		background: #25d366;
+		opacity: 0.55;
+		animation: tt-wa-pulse 2s ease-out infinite;
+		z-index: -1;
+	}
+}
+
+.tt-float-wa svg {
+	position: relative;
+	z-index: 1;
+}
+
+@keyframes tt-wa-pulse {
+	0% {
+		transform: scale(1);
+		opacity: 0.55;
+	}
+	70% {
+		transform: scale(1.75);
+		opacity: 0;
+	}
+	100% {
+		transform: scale(1.75);
+		opacity: 0;
+	}
+}
+
+/* Label bubble on hover (hidden on touch screens) */
+.tt-float-wa__tip {
+	position: absolute;
+	inset-inline-end: calc(100% + 0.6rem);
+	white-space: nowrap;
+	padding: 0.35rem 0.7rem;
+	border-radius: 999px;
+	background: #111;
+	color: #fff;
+	font-size: 0.78rem;
+	font-weight: 600;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s ease;
+}
+
+.tt-float-wa:hover .tt-float-wa__tip,
+.tt-float-wa:focus .tt-float-wa__tip {
+	opacity: 1;
+}
+
+@media (hover: none) {
+	.tt-float-wa__tip {
+		display: none;
+	}
+}

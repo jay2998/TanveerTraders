@@ -1,0 +1,109 @@
+/*
+Theme Name: Tanveer Traders
+Description: RTL overrides for the Tanveer Traders theme. Enqueued when is_rtl() is true, and on Urdu pages (see functions.php).
+
+Note: style.css is written with CSS logical properties (inline-start/end,
+margin-inline, padding-inline, text-align: start …), so the browser already
+mirrors the layout once dir="rtl" is set. Only glyph direction, bidi isolation
+and a few reading-order details are corrected here — mirroring an already
+mirrored rule would double-flip it.
+*/
+
+/* --------------------------------------------------------------------------
+   1. Directional glyphs point left in RTL
+   ---------------------------------------------------------------------- */
+
+.tt-link-arrow::after {
+	content: "\2190\00a0"; /* ← instead of → */
+}
+
+/* --------------------------------------------------------------------------
+   2. Latin / numeric runs stay LTR inside RTL text so the phone number,
+   the brand name and prices are never read backwards.
+   ---------------------------------------------------------------------- */
+
+.tt-phone,
+.tt-footer__phone,
+.tt-callbar a,
+.tt-logo__name,
+.tt-hero h1,
+.tt-404__code,
+.tt-product__price,
+.tt-product-single__price {
+	unicode-bidi: isolate;
+}
+
+.tt-phone,
+.tt-footer__phone,
+.tt-callbar a,
+.tt-404__code {
+	direction: ltr;
+}
+
+/* --------------------------------------------------------------------------
+   3. Language switcher always reads English → اردو
+   ---------------------------------------------------------------------- */
+
+.tt-lang {
+	direction: ltr;
+}
+
+.tt-lang__link[lang="ur"] {
+	direction: rtl;
+}
+
+/* --------------------------------------------------------------------------
+   4. Search field: placeholder hugs the reading edge in RTL
+   ---------------------------------------------------------------------- */
+
+.tt-searchform__field {
+	text-align: right;
+}
+
+.tt-searchform__field::placeholder {
+	text-align: right;
+	opacity: 0.75;
+}
+
+/* --------------------------------------------------------------------------
+   5. Entries, cards and headings keep their start alignment in RTL
+   ---------------------------------------------------------------------- */
+
+.tt-section__head,
+.tt-entry,
+.tt-entry--single,
+.tt-card {
+	text-align: right;
+}
+
+/* Nastaliq needs more vertical breathing room than Latin text */
+html[lang^="ur"] body.tt-lang-ur .tt-card,
+html[lang^="ur"] body.tt-lang-ur .tt-entry {
+	line-height: 2.2;
+}
+
+html[lang^="ur"] body.tt-lang-ur .tt-entry__meta,
+html[lang^="ur"] body.tt-lang-ur .tt-card__list,
+html[lang^="ur"] body.tt-lang-ur .tt-logo__tagline {
+	line-height: 2.4;
+}
+
+/* --------------------------------------------------------------------------
+   6. Product pages (TT Products)
+   ---------------------------------------------------------------------- */
+
+.tt-woo__head {
+	text-align: right;
+}
+
+/* --------------------------------------------------------------------------
+   7. Footer
+   ---------------------------------------------------------------------- */
+
+.tt-footer__grid {
+	text-align: right;
+}
+
+.tt-footer__bottom {
+	text-align: right;
+}
