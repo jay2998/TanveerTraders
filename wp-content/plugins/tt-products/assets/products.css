@@ -1,0 +1,643 @@
+/*
+ * TT Products — product grid, cards, single product, service & contact blocks.
+ * Mobile-first. Uses the theme's CSS variables with safe fallbacks.
+ */
+
+.tt-products {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: clamp(0.6rem, 2vw, 1.25rem);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 900px) {
+	.tt-products {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+.tt-products__empty {
+	grid-column: 1 / -1;
+	padding: 1.5rem;
+	border: 1px dashed var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	background: var(--tt-white, #fff);
+	color: var(--tt-muted, #5d6b80);
+	text-align: center;
+}
+
+/* Card ----------------------------------------------------------------- */
+
+.tt-product {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	background: var(--tt-white, #fff);
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(8, 38, 90, 0.06);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tt-product:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 2px 4px rgba(8, 38, 90, 0.06), 0 14px 32px rgba(8, 38, 90, 0.12);
+}
+
+.tt-product__thumb {
+	display: block;
+	position: relative;
+	background: #eef1f6;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+}
+
+.tt-product__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin: 0;
+	border-radius: 0;
+}
+
+/* Neutral placeholder when the product has no picture (never the
+   TANVEER TRADERS demo graphic, never a letter badge). */
+.tt-product__placeholder {
+	display: grid;
+	place-items: center;
+	width: 100%;
+	height: 100%;
+	min-height: 120px;
+	background: #eef1f6;
+	color: #9aa7b8;
+}
+
+.tt-product__placeholder-icon {
+	width: 44%;
+	max-width: 96px;
+	height: auto;
+	opacity: 0.9;
+}
+
+.tt-product__placeholder--lg {
+	min-height: 260px;
+	border-radius: 12px;
+	aspect-ratio: 1 / 1;
+}
+
+.tt-product__placeholder--lg .tt-product__placeholder-icon {
+	max-width: 140px;
+}
+
+.tt-product__body {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	padding: 0.85rem;
+}
+
+.tt-product__cat {
+	align-self: flex-start;
+	margin-bottom: 0.35rem;
+	padding: 0.1rem 0.55rem;
+	border-radius: 999px;
+	background: var(--tt-blue-100, #e7f0fc);
+	color: var(--tt-blue-700, #0f56b8);
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+	text-decoration: none;
+}
+
+.tt-product__cat:hover {
+	background: var(--tt-blue, #1167d8);
+	color: #fff;
+}
+
+.tt-product__title {
+	margin: 0 0 0.5rem;
+	font-size: 0.98rem;
+	line-height: 1.35;
+	/* Two lines minimum, clamped: every card in a row keeps the same height. */
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	min-height: 2.7em;
+}
+
+.tt-product__title a {
+	color: var(--tt-blue-900, #08265a);
+	text-decoration: none;
+}
+
+.tt-product__title a:hover {
+	color: var(--tt-orange-600, #c2410c);
+}
+
+.tt-product__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.35rem;
+	margin-bottom: 0.75rem;
+}
+
+.tt-product__price {
+	color: var(--tt-orange-600, #c2410c);
+	font-weight: 800;
+	font-size: 1.02rem;
+}
+
+.tt-product__price--ask {
+	color: var(--tt-muted, #5d6b80);
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.tt-product__stock {
+	font-size: 0.72rem;
+	font-weight: 700;
+	padding: 0.1rem 0.5rem;
+	border-radius: 999px;
+	background: #ecfdf5;
+	color: #047857;
+}
+
+.tt-product.is-outofstock .tt-product__stock {
+	background: #fef2f2;
+	color: #b91c1c;
+}
+
+.tt-product.is-onorder .tt-product__stock,
+.tt-product.is-backorder .tt-product__stock {
+	background: #fffbeb;
+	color: #b45309;
+}
+
+/* Two-line description preview on every card. Clamped like the title so
+   all cards in a row keep the same height; skipped entirely when a product
+   has no description. */
+.tt-product__excerpt {
+	margin: -0.35rem 0 0.8rem;
+	color: var(--tt-muted, #5d6b80);
+	font-size: 0.85rem;
+	line-height: 1.45;
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.tt-product__actions {
+	display: flex;
+	gap: 0.4rem;
+	margin-top: auto;
+}
+
+.tt-product__actions .tt-btn {
+	flex: 1 1 auto;
+	padding: 0.5rem 0.6rem;
+	font-size: 0.82rem;
+}
+
+/* Buttons -------------------------------------------------------------- */
+
+/* WhatsApp green darkened so white text clears WCAG AA (4.5:1). */
+.tt-btn--whatsapp {
+	background: #15803d !important;
+	border-color: #15803d !important;
+	color: #fff !important;
+}
+
+.tt-btn--whatsapp:hover,
+.tt-btn--whatsapp:focus {
+	background: #166534 !important;
+	color: #fff !important;
+}
+
+.tt-phone-link {
+	color: var(--tt-blue-700, #0f56b8);
+	font-weight: 800;
+	font-size: 1.15rem;
+	text-decoration: none;
+}
+
+/* Pagination ----------------------------------------------------------- */
+
+.tt-pagination {
+	margin-top: 1.75rem;
+}
+
+/* Single product ------------------------------------------------------- */
+
+.tt-product-single {
+	background: var(--tt-white, #fff);
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	padding: clamp(1rem, 3vw, 2rem);
+}
+
+.tt-product-single__grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+	.tt-product-single__grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.tt-product-single__media img {
+	display: block;
+	width: 100%;
+	border-radius: 12px;
+}
+
+/* Gallery: fixed 1:1 stage + thumbnail strip (vanilla JS switching). */
+.tt-gallery__stage {
+	position: relative;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	border-radius: 12px;
+	background: #eef1f6;
+	border: 1px solid var(--tt-border, #dbe4f0);
+}
+
+.tt-gallery__stage .tt-gallery__main,
+.tt-gallery__stage img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin: 0;
+	border-radius: 0;
+}
+
+.tt-gallery__stage .tt-product__placeholder {
+	aspect-ratio: 1 / 1;
+}
+
+.tt-gallery__thumbs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0.65rem 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.tt-gallery__thumb {
+	display: block;
+	padding: 0;
+	width: 64px;
+	height: 64px;
+	overflow: hidden;
+	border: 2px solid var(--tt-border, #dbe4f0);
+	border-radius: 10px;
+	background: #eef1f6;
+	cursor: pointer;
+	transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.tt-gallery__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin: 0;
+	border-radius: 0;
+}
+
+.tt-gallery__thumb:hover {
+	transform: translateY(-2px);
+}
+
+.tt-gallery__thumb.is-active {
+	border-color: var(--tt-orange-600, #c2410c);
+}
+
+.tt-product-single__title {
+	margin-top: 0.35rem;
+	font-size: clamp(1.35rem, 3.5vw, 2rem);
+}
+
+.tt-product-single__price {
+	color: var(--tt-orange-600, #c2410c);
+	font-size: 1.6rem;
+	font-weight: 800;
+	margin-bottom: 0.35rem;
+}
+
+.tt-product-single__stock {
+	display: inline-block;
+	padding: 0.2rem 0.7rem;
+	border-radius: 999px;
+	background: #ecfdf5;
+	color: #047857;
+	font-size: 0.82rem;
+	font-weight: 700;
+}
+
+.tt-product-single__stock.is-outofstock {
+	background: #fef2f2;
+	color: #b91c1c;
+}
+
+.tt-product-single__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+	margin: 1.25rem 0;
+}
+
+.tt-product-single__specs-title {
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+}
+
+/* Specs: a real label / value table ("Label: value" per row). */
+.tt-product-single__specs {
+	width: 100%;
+	margin: 0 0 1.5rem;
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 10px;
+	background: var(--tt-white, #fff);
+	font-size: 0.92rem;
+}
+
+.tt-product-single__specs th,
+.tt-product-single__specs td {
+	padding: 0.55rem 0.75rem;
+	border-bottom: 1px solid var(--tt-border, #dbe4f0);
+	text-align: start;
+	vertical-align: top;
+}
+
+.tt-product-single__specs tr:last-child th,
+.tt-product-single__specs tr:last-child td {
+	border-bottom: 0;
+}
+
+.tt-product-single__specs th {
+	width: 42%;
+	font-weight: 700;
+	color: var(--tt-blue-900, #08265a);
+	background: #f5f8fd;
+}
+
+.tt-product-single__specs td {
+	color: var(--tt-muted, #5d6b80);
+}
+
+/* Related products under the single product. */
+.tt-product-single__related {
+	margin-top: 2rem;
+	border-top: 1px solid var(--tt-border, #dbe4f0);
+	padding-top: 1.25rem;
+}
+
+.tt-product-single__related h2 {
+	margin-bottom: 1rem;
+	font-size: 1.15rem;
+}
+
+/* Sticky WhatsApp bar on mobile (single product pages). */
+.tt-wa-sticky {
+	position: fixed;
+	inset-inline: 0;
+	bottom: 0;
+	z-index: 90;
+	display: flex;
+	gap: 0.5rem;
+	padding: 0.55rem 0.75rem;
+	background: var(--tt-white, #fff);
+	border-top: 1px solid var(--tt-border, #dbe4f0);
+	box-shadow: 0 -6px 20px rgba(8, 38, 90, 0.16);
+}
+
+.tt-wa-sticky .tt-btn--whatsapp {
+	flex: 1 1 auto;
+}
+
+.tt-wa-sticky__call {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	flex: none;
+	padding: 0.5rem 0.9rem;
+	border: 2px solid var(--tt-blue, #1167d8);
+	border-radius: 999px;
+	background: var(--tt-white, #fff);
+	color: var(--tt-blue-700, #0f56b8);
+	font-weight: 700;
+	font-size: 0.9rem;
+	text-decoration: none;
+}
+
+/* The theme's call bar would collide with it — stand down on this page. */
+@media (max-width: 899px) {
+	body.tt-single-product .tt-callbar {
+		display: none;
+	}
+	body.tt-single-product .tt-wa-sticky {
+		display: flex;
+	}
+}
+
+@media (min-width: 900px) {
+	.tt-wa-sticky {
+		display: none;
+	}
+}
+
+.tt-product-single__content {
+	margin-top: 1.5rem;
+	border-top: 1px solid var(--tt-border, #dbe4f0);
+	padding-top: 1rem;
+}
+
+/* Service cards (Repairing Services page) ------------------------------ */
+
+.tt-services {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1rem;
+	margin: 1.5rem 0;
+}
+
+@media (min-width: 700px) {
+	.tt-services {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1000px) {
+	.tt-services {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+/* "View all services" link under the home-page teaser grid. */
+.tt-services__more {
+	margin: 0 0 1.5rem;
+	text-align: center;
+}
+
+.tt-service {
+	padding: 1.15rem;
+	background: var(--tt-white, #fff);
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	border-top: 4px solid var(--tt-orange, #f97316);
+}
+
+.tt-service__icon {
+	display: grid;
+	place-items: center;
+	width: 46px;
+	height: 46px;
+	margin-bottom: 0.7rem;
+	border-radius: 13px;
+	background: var(--tt-blue-100, #e7f0fc);
+	color: var(--tt-blue-700, #0f56b8);
+}
+
+.tt-service__icon svg {
+	width: 26px;
+	height: 26px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.8;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.tt-service h3 {
+	margin-bottom: 0.4rem;
+	font-size: 1.02rem;
+	color: var(--tt-blue-900, #08265a);
+}
+
+.tt-service p {
+	color: var(--tt-muted, #5d6b80);
+	font-size: 0.92rem;
+	margin-bottom: 0.9rem;
+}
+
+/* Contact page --------------------------------------------------------- */
+
+.tt-contact-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1rem;
+	margin: 1.25rem 0 2rem;
+}
+
+@media (min-width: 700px) {
+	.tt-contact-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1000px) {
+	.tt-contact-grid {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+.tt-contact-block {
+	padding: 1.1rem;
+	background: var(--tt-white, #fff);
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+}
+
+.tt-contact-block h3 {
+	margin-bottom: 0.5rem;
+	font-size: 0.85rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--tt-blue-700, #0f56b8);
+}
+
+.tt-contact-block p {
+	margin: 0;
+}
+
+.tt-hours {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.tt-hours li {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.35rem;
+	padding: 0.25rem 0;
+	border-bottom: 1px dashed var(--tt-border, #dbe4f0);
+	font-size: 0.9rem;
+}
+
+.tt-hours li:last-child {
+	border-bottom: 0;
+}
+
+.tt-map {
+	overflow: hidden;
+	border: 1px solid var(--tt-border, #dbe4f0);
+	border-radius: 12px;
+	background: var(--tt-blue-50, #f3f8ff);
+}
+
+.tt-map iframe {
+	display: block;
+	width: 100%;
+	border: 0;
+}
+
+/* Click-to-load facade: the real Google Maps iframe (an external origin)
+   is only injected when the visitor presses the button, so the page never
+   pays for it up front. Without JS the <noscript> iframe shows instead. */
+.tt-map__facade {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.7rem;
+	min-height: 340px;
+	padding: 2rem 1.25rem;
+	text-align: center;
+}
+
+.tt-map__pin {
+	display: grid;
+	place-items: center;
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	background: var(--tt-orange-100, #ffedd9);
+	color: var(--tt-orange, #f97316);
+}
+
+/* Loaded: hide the placeholder, the iframe takes over. */
+.tt-map--facade.is-loaded .tt-map__facade {
+	display: none;
+}
+
+/* Live search (page level) --------------------------------------------- */
+
+.tt-live {
+	position: relative;
+	margin-bottom: 1.5rem;
+}
