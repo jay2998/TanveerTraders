@@ -1,0 +1,1146 @@
+# Copyright (C) 2026 Tanveer Traders
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tanveer Traders 1.0.0\n"
+"Report-Msgid-Bugs-To: https://tanveertraders.pk/\n"
+"Last-Translator: Tanveer Traders\n"
+"Language: ur\n"
+"Language-Team: Urdu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tt i18n-extract\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tt-products\n"
+
+#: inc/import.php:130
+msgid "Import products from a CSV file"
+msgstr ""
+
+#: inc/import.php:142
+msgid "Import finished."
+msgstr ""
+
+#: inc/import.php:147
+msgid "View products"
+msgstr ""
+
+#: inc/import.php:150
+msgid "Dismiss this summary"
+msgstr ""
+
+#: inc/import.php:156
+msgid "The import was cancelled. Nothing else will be added."
+msgstr ""
+
+#: inc/import.php:161
+msgid "The import is running — the next batch of 10 rows is sent automatically. Keep this page open."
+msgstr ""
+
+#: inc/import.php:169
+msgid "1. Download the sample CSV"
+msgstr ""
+
+#: inc/import.php:171
+msgid "Save the sample file, replace the example rows with your own products, then upload it here. One row = one product."
+msgstr ""
+
+#: inc/import.php:173
+msgid "Download the sample CSV (5 example rows)"
+msgstr ""
+
+#: inc/import.php:180
+msgid "Column"
+msgstr ""
+
+#: inc/import.php:181
+msgid "Required"
+msgstr ""
+
+#: inc/import.php:182
+msgid "What to put in it"
+msgstr ""
+
+#: inc/import.php:186
+msgid "Yes"
+msgstr ""
+
+#: inc/import.php:186
+msgid "Product name. Rows with a name that already exists are skipped."
+msgstr ""
+
+#: inc/import.php:187
+#: inc/import.php:188
+#: inc/import.php:189
+#: inc/import.php:190
+#: inc/import.php:191
+#: inc/import.php:192
+msgid "No"
+msgstr ""
+
+#: inc/import.php:187
+msgid "Category slug, e.g. geyser-spare-parts. Created if it does not exist yet."
+msgstr ""
+
+#: inc/import.php:188
+msgid "Exactly as it should show (e.g. 1,500)."
+msgstr ""
+
+#: inc/import.php:189
+msgid "in stock / on order / backorder / out of stock."
+msgstr ""
+
+#: inc/import.php:190
+msgid "One specification per line, separated with the | character (e.g. Voltage: 220V|Warranty: 3 months)."
+msgstr ""
+
+#: inc/import.php:191
+msgid "File name of a picture that is already in the Media Library (e.g. fan-motor.jpg)."
+msgstr ""
+
+#: inc/import.php:192
+msgid "Full product description in plain English. Line breaks become paragraphs (e.g. Fits selected 1.5 ton split AC units. ...)."
+msgstr "مکمل مصنوع کی تفصیل انگریزی میں لکھیں۔ نئی لکیریں پیراگراف بن جاتی ہیں (مثلاً Fits selected 1.5 ton split AC units. ...)۔"
+
+#: inc/import.php:196
+msgid "2. Choose the file"
+msgstr ""
+
+#: inc/import.php:203
+msgid "Upload and start importing"
+msgstr ""
+
+#: inc/import.php:207
+msgid "The file is imported in batches of 10 rows, so the import survives short script time limits on free hosting."
+msgstr ""
+
+#: inc/import.php:210
+msgid "3. Delete demo products"
+msgstr ""
+
+#: inc/import.php:212
+msgid "Removes only the sample products that carry the demo flag (created by Setup → Add demo products). Products you added yourself are never touched."
+msgstr ""
+
+#: inc/import.php:218
+msgid "Delete every demo product? Your own products will not be affected."
+msgstr ""
+
+#: inc/import.php:221
+#: inc/setup.php:788
+msgid "Delete all demo products"
+msgstr ""
+
+#: inc/import.php:233
+msgid "How this import works"
+msgstr ""
+
+#: inc/import.php:237
+msgid "English"
+msgstr ""
+
+#: inc/import.php:239
+msgid "Download the sample CSV below and fill it in with your products. One row = one product."
+msgstr ""
+
+#: inc/import.php:240
+msgid "The first row must stay as it is: title, category_slug, price, stock_status, specs, image_filename, description."
+msgstr ""
+
+#: inc/import.php:241
+msgid "Upload the file. The import then processes 10 rows at a time and the progress bar shows how far along it is — keep this page open."
+msgstr ""
+
+#: inc/import.php:242
+msgid "When it finishes you get a report: how many products were created, how many rows were skipped because the name already existed, and which pictures could not be found."
+msgstr ""
+
+#: inc/import.php:244
+msgid "Good to know"
+msgstr ""
+
+#: inc/import.php:246
+msgid "A picture must already be in the Media Library — the import only matches file names, it never uploads files."
+msgstr ""
+
+#: inc/import.php:247
+msgid "If a picture is not found the product is still added, just without a picture, and the row is listed in the report."
+msgstr ""
+
+#: inc/import.php:248
+msgid "If the name already exists the row is skipped, so you can safely run the same file twice."
+msgstr ""
+
+#: inc/import.php:249
+msgid "The category slug is looked up as it is written; a slug that does not exist yet is created (e.g. geyser-spare-parts becomes “Geyser Spare Parts”)."
+msgstr ""
+
+#: inc/import.php:250
+msgid "Everything on this page is admin-only and protected by a security nonce."
+msgstr ""
+
+#: inc/import.php:287
+msgid "Importing…"
+msgstr ""
+
+#: inc/import.php:293
+msgid "Processed %1$d of %2$d rows (%3$d%%)."
+msgstr ""
+
+#: inc/import.php:307
+#: inc/import.php:361
+msgid "Products created"
+msgstr ""
+
+#: inc/import.php:308
+msgid "Duplicates skipped"
+msgstr ""
+
+#: inc/import.php:309
+#: inc/import.php:364
+msgid "Pictures matched"
+msgstr ""
+
+#: inc/import.php:310
+#: inc/import.php:363
+msgid "Pictures not found"
+msgstr ""
+
+#: inc/import.php:318
+msgid "Problems so far"
+msgstr ""
+
+#: inc/import.php:329
+#: inc/import.php:378
+msgid "Only the first 100 problems are listed."
+msgstr ""
+
+#: inc/import.php:335
+msgid "Cancel the import"
+msgstr ""
+
+#: inc/import.php:341
+msgid "Continue manually (next 10 rows)"
+msgstr ""
+
+#: inc/import.php:342
+msgid "Use this button if the progress bar stops moving."
+msgstr ""
+
+#: inc/import.php:362
+msgid "Rows skipped (name already exists)"
+msgstr ""
+
+#: inc/import.php:365
+msgid "Rows processed"
+msgstr ""
+
+#: inc/import.php:371
+msgid "Rows that need attention"
+msgstr ""
+
+#: inc/import.php:397
+#: inc/import.php:400
+#: inc/import.php:697
+#: inc/import.php:764
+#: inc/import.php:767
+#: inc/import.php:808
+#: inc/import.php:811
+#: inc/setup.php:820
+#: inc/setup.php:835
+#: inc/setup.php:856
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: inc/import.php:448
+msgid "Please choose a CSV file first."
+msgstr ""
+
+#: inc/import.php:454
+msgid "The file could not be uploaded. Check its size (under 2 MB) and try again."
+msgstr ""
+
+#: inc/import.php:458
+msgid "The file is larger than 2 MB. Split it into smaller files and import them one after another."
+msgstr ""
+
+#: inc/import.php:464
+msgid "Could not create the temporary import folder. Check the uploads folder permissions."
+msgstr ""
+
+#: inc/import.php:469
+msgid "The file could not be moved into the uploads folder."
+msgstr ""
+
+#: inc/import.php:510
+msgid "The file could not be opened. Is it a real CSV file?"
+msgstr ""
+
+#: inc/import.php:516
+msgid "The file is empty."
+msgstr ""
+
+#: inc/import.php:53
+#: inc/import.php:54
+msgid "Import"
+msgstr ""
+
+#: inc/import.php:547
+msgid "The first row must be the column names and it must contain \"title\". Download the sample CSV to see the format."
+msgstr ""
+
+#: inc/import.php:562
+msgid "The file has a header but no product rows."
+msgstr ""
+
+#: inc/import.php:591
+msgid "No import is running."
+msgstr ""
+
+#: inc/import.php:611
+msgid "The import could not read the column names — please upload the CSV again."
+msgstr ""
+
+#: inc/import.php:618
+msgid "The temporary import file is missing — please upload the CSV again."
+msgstr ""
+
+#: inc/import.php:623
+msgid "The import file could not be reopened."
+msgstr ""
+
+#: inc/import.php:691
+msgid "Your security check failed — reload the page and try again."
+msgstr ""
+
+#: inc/import.php:786
+#: inc/setup.php:862
+msgid "%d demo products deleted."
+msgstr ""
+
+#: inc/import.php:863
+msgid "Row %d has no product name — skipped."
+msgstr ""
+
+#: inc/import.php:88
+msgid "Processed {done} of {total} rows ({percent}%)."
+msgstr ""
+
+#: inc/import.php:89
+msgid "Import finished — opening the report…"
+msgstr ""
+
+#: inc/import.php:90
+msgid "The import stopped. Reload the page and press “Continue manually” to keep going."
+msgstr ""
+
+#: inc/import.php:906
+msgid "Row %1$d (%2$s) could not be created — skipped."
+msgstr ""
+
+#: inc/import.php:91
+msgid "The connection was lost. Press “Continue manually” below to keep going."
+msgstr ""
+
+#: inc/import.php:938
+msgid "Category \"%1$s\" could not be used for \"%2$s\"."
+msgstr ""
+
+#: inc/import.php:975
+msgid "Picture \"%1$s\" was not found in the Media Library for \"%2$s\" (added without a picture)."
+msgstr ""
+
+#: inc/meta-boxes.php:154
+msgid "Price"
+msgstr ""
+
+#: inc/meta-boxes.php:155
+msgid "Stock"
+msgstr ""
+
+#: inc/meta-boxes.php:158
+msgid "Demo?"
+msgstr ""
+
+#: inc/meta-boxes.php:16
+msgid "In stock"
+msgstr "دستیاب"
+
+#: inc/meta-boxes.php:17
+msgid "On order (2-3 days)"
+msgstr "آرڈر پر (2-3 دن)"
+
+#: inc/meta-boxes.php:18
+msgid "Available on backorder"
+msgstr "بیک آرڈر پر دستیاب"
+
+#: inc/meta-boxes.php:183
+msgid "DEMO"
+msgstr "ڈیمو"
+
+#: inc/meta-boxes.php:19
+msgid "Out of stock"
+msgstr "ختم"
+
+#: inc/meta-boxes.php:40
+msgid "Product details (price, stock, short specs)"
+msgstr ""
+
+#: inc/meta-boxes.php:63
+msgid "Fill in what you can and leave the rest empty — everything here is optional."
+msgstr ""
+
+#: inc/meta-boxes.php:67
+msgid "Price (optional)"
+msgstr ""
+
+#: inc/meta-boxes.php:70
+msgid "e.g. 1,500"
+msgstr ""
+
+#: inc/meta-boxes.php:71
+msgid "Type the price as you want it shown (e.g. 1,500). Leave blank if you would rather be asked on WhatsApp."
+msgstr ""
+
+#: inc/meta-boxes.php:75
+msgid "Stock status"
+msgstr ""
+
+#: inc/meta-boxes.php:86
+msgid "Short specs"
+msgstr ""
+
+#: inc/meta-boxes.php:88
+msgid "Compatibility: 1.5 ton split AC\nWarranty: 6 months\nCondition: brand new"
+msgstr ""
+
+#: inc/meta-boxes.php:89
+msgid "One specification per line. These appear on the product page and in search results."
+msgstr ""
+
+#: inc/post-types.php:116
+msgid "Air conditioner and HVAC spare parts: PCBs, fan motors, gas, thermostats, filters and controls."
+msgstr "ایئر کنڈیشنر اور ایچ وی ای سی پرٹس: پی سی بی، فین موٹر، گیس، تھرموسٹیٹ، فلٹر اور کنٹرول۔"
+
+#: inc/post-types.php:117
+msgid "Fridge, deep freezer and refrigeration parts: thermostats, compressors, gaskets, relays and sensors."
+msgstr "فریج، ڈیپ فریزر اور ریفریجیشن پرٹس: تھرموسٹیٹ، کمپریسر، گاسکٹ، ریلے اور سینسر۔"
+
+#: inc/post-types.php:118
+msgid "Electrical accessories: sockets, switches, MCBs, capacitors, wires and connectors."
+msgstr "برقی سامان: ساکٹ، سوئچ، ایم سی بی، کیپیسٹر، تاریں اور کنیکٹرز۔"
+
+#: inc/post-types.php:119
+msgid "Automatic washing machine parts: drain pumps, timers, inlet valves, belts and door locks."
+msgstr "آٹومیٹک واشنگ مشین پرٹس: ڈرین پمپ، ٹائمر، ان لیٹ والو، بیلٹ اور ڈور لاک۔"
+
+#: inc/post-types.php:120
+msgid "Microwave oven spare parts: magnetrons, door switches, turntable motors, fuses and diodes."
+msgstr "مائیکروویو اوون پرٹس: میگنیٹرون، ڈور سوئچ، ٹرن ٹیبل موٹر، فیوز اور ڈائیڈ۔"
+
+#: inc/post-types.php:121
+msgid "Water dispenser spare parts: faucets, cooling compressors, thermostats and tanks."
+msgstr "واٹر ڈسپنسر پرٹس: فاوچیٹ، کولنگ کمپریسر، تھرموسٹیٹ اور ٹینک۔"
+
+#: inc/post-types.php:122
+msgid "Geyser spare parts: heating elements, ignition coils, thermostats and safety valves."
+msgstr "جیسر پرٹس: ہیٹنگ ایلیمنٹ، اگنشن کوائل، تھرموسٹیٹ اور سیفٹی والوز۔"
+
+#: inc/post-types.php:27
+#: inc/post-types.php:29
+#: inc/template-tags.php:365
+msgid "Products"
+msgstr "پروڈکٹس"
+
+#: inc/post-types.php:28
+#: inc/post-types.php:30
+msgid "Product"
+msgstr ""
+
+#: inc/post-types.php:31
+msgid "Add New"
+msgstr ""
+
+#: inc/post-types.php:32
+msgid "Add New Product"
+msgstr ""
+
+#: inc/post-types.php:33
+msgid "New Product"
+msgstr ""
+
+#: inc/post-types.php:34
+msgid "Edit Product"
+msgstr ""
+
+#: inc/post-types.php:35
+msgid "View Product"
+msgstr ""
+
+#: inc/post-types.php:36
+#: inc/setup.php:101
+msgid "All Products"
+msgstr "تمام مصنوعات"
+
+#: inc/post-types.php:37
+msgid "Search Products"
+msgstr ""
+
+#: inc/post-types.php:38
+msgid "Parent Products:"
+msgstr ""
+
+#: inc/post-types.php:39
+msgid "No products found."
+msgstr ""
+
+#: inc/post-types.php:40
+msgid "No products found in Trash."
+msgstr ""
+
+#: inc/post-types.php:41
+msgid "Product picture"
+msgstr ""
+
+#: inc/post-types.php:42
+msgid "Set product picture"
+msgstr ""
+
+#: inc/post-types.php:43
+msgid "Remove product picture"
+msgstr ""
+
+#: inc/post-types.php:73
+msgid "Product Categories"
+msgstr ""
+
+#: inc/post-types.php:74
+msgid "Product Category"
+msgstr ""
+
+#: inc/post-types.php:75
+msgid "Search Categories"
+msgstr ""
+
+#: inc/post-types.php:76
+msgid "All Categories"
+msgstr ""
+
+#: inc/post-types.php:77
+msgid "Parent Category"
+msgstr ""
+
+#: inc/post-types.php:78
+msgid "Parent Category:"
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "Edit Category"
+msgstr ""
+
+#: inc/post-types.php:80
+msgid "View Category"
+msgstr ""
+
+#: inc/post-types.php:81
+msgid "Update Category"
+msgstr ""
+
+#: inc/post-types.php:82
+msgid "Add New Category"
+msgstr ""
+
+#: inc/post-types.php:83
+msgid "New Category Name"
+msgstr ""
+
+#: inc/post-types.php:84
+msgid "Categories"
+msgstr ""
+
+#: inc/post-types.php:85
+msgid "No categories found."
+msgstr ""
+
+#: inc/search.php:123
+msgid "Category"
+msgstr ""
+
+#: inc/search.php:49
+msgid "Searching…"
+msgstr "تلاش ہو رہی ہے…"
+
+#: inc/search.php:50
+msgid "No products match. Try another word, or ask us on WhatsApp."
+msgstr "کوئی پروڈکٹ میل نہیں۔ کوئی اور لفظ آزمائیں، یا واٹس اپ پر ہم سے پوچھیں۔"
+
+#: inc/search.php:51
+msgid "Search failed."
+msgstr "تلاش ناکام رہی۔"
+
+#: inc/search.php:52
+msgid "Open the full results page"
+msgstr "مکمل نتائج کا صفحہ کھولیں"
+
+#: inc/search.php:53
+#: inc/search.php:72
+msgid "All categories"
+msgstr "تمام زمرے"
+
+#: inc/search.php:54
+msgid "View all products"
+msgstr "تمام مصنوعات دیکھیں"
+
+#: inc/search.php:55
+#: inc/template-tags.php:321
+msgid "Ask on WhatsApp"
+msgstr "واٹس اپ پر پوچھیں"
+
+#: inc/settings.php:154
+msgid "Monday - Sunday"
+msgstr "پیر تا اتوار"
+
+#: inc/settings.php:154
+msgid "9:00 am - 10:00 pm"
+msgstr "صبح 9:00 سے رات 10:00 تک"
+
+#: inc/settings.php:380
+msgid "Map to Tanveer Traders"
+msgstr "تنویر ٹریڈرز کا نقشہ"
+
+#: inc/settings.php:385
+msgid "Load the map"
+msgstr "نقشہ لوڈ کریں"
+
+#: inc/settings.php:576
+msgid "Call us"
+msgstr "ہمیں کال کریں"
+
+#: inc/settings.php:579
+#: inc/template-tags.php:295
+msgid "WhatsApp"
+msgstr "واٹس ایپ"
+
+#: inc/settings.php:581
+#: inc/template-tags.php:647
+msgid "Chat on WhatsApp"
+msgstr "واٹس ایپ پر بات کریں"
+
+#: inc/settings.php:583
+#: inc/settings.php:690
+msgid "Business hours"
+msgstr "کاروباری اوقات"
+
+#: inc/settings.php:586
+#: inc/settings.php:666
+msgid "Address"
+msgstr "پتہ"
+
+#: inc/settings.php:589
+msgid "Get directions"
+msgstr "نقشے پر راستہ دیکھیں"
+
+#: inc/settings.php:603
+msgid "Find us on the map"
+msgstr "نقشے پر ہمیں تلاش کریں"
+
+#: inc/settings.php:651
+msgid "Business details"
+msgstr ""
+
+#: inc/settings.php:658
+msgid "Phone number"
+msgstr ""
+
+#: inc/settings.php:674
+msgid "Google Maps search"
+msgstr ""
+
+#: inc/settings.php:682
+msgid "Map embed URL (optional)"
+msgstr ""
+
+#: inc/settings.php:699
+msgid "Trust section on the home page (optional)"
+msgstr "ہوم پیج پر بھروسے کا حصہ (اختیاری)"
+
+#: inc/settings.php:706
+msgid "Proof points (one per line)"
+msgstr "ثبوت کے نکات (ہر سطر ایک)"
+
+#: inc/settings.php:714
+msgid "Customer reviews (one per line)"
+msgstr "گاہکوں کی رائے (ہر سطر ایک)"
+
+#: inc/settings.php:723
+msgid "WhatsApp settings"
+msgstr ""
+
+#: inc/settings.php:730
+msgid "WhatsApp number"
+msgstr ""
+
+#: inc/settings.php:738
+msgid "Product message (English)"
+msgstr ""
+
+#: inc/settings.php:746
+msgid "Product message (Urdu)"
+msgstr ""
+
+#: inc/settings.php:759
+#: inc/settings.php:760
+msgid "Tanveer Traders"
+msgstr ""
+
+#: inc/settings.php:777
+msgid "Tanveer Traders - site settings"
+msgstr ""
+
+#: inc/settings.php:779
+msgid "Everything the website shows about your business comes from this page: the phone number in the header and footer, the address and map on the Contact page and home page, the business hours, and the WhatsApp number and messages. Change a value, press Save Changes, and the whole site updates at once."
+msgstr ""
+
+#: inc/settings.php:794
+msgid "Used in the header, footer, Contact page, home page and the Google search schema."
+msgstr ""
+
+#: inc/settings.php:801
+msgid "These messages are sent when someone taps a WhatsApp button on a product. The product name and link are added automatically."
+msgstr ""
+
+#: inc/settings.php:813
+msgid "Shown in the header, footer and schema. Enter it exactly as customers should read it, e.g. 0307-9492059."
+msgstr ""
+
+#: inc/settings.php:825
+msgid "Shown on the Contact page, the home page and in the Google search schema."
+msgstr ""
+
+#: inc/settings.php:837
+msgid "What the Google Map should find — a place code, street, area or city. The map updates as soon as you save."
+msgstr ""
+
+#: inc/settings.php:849
+msgid "Optional. In Google Maps: Share → Embed a copy → copy the whole URL (or the src of the iframe) and paste it here. When this field is filled in, the map is taken from it exactly and the search above is ignored. Leave empty to use the search."
+msgstr ""
+
+#: inc/settings.php:861
+msgid "One period per line, in the format: Day - Day: open - close. Example:"
+msgstr ""
+
+#: inc/settings.php:869
+msgid "Optional. The home page shows this block only when something is written here — the website never invents numbers, statistics or reviews. Leave both fields empty to keep the block hidden."
+msgstr "اختیاری۔ یہاں کچھ لکھنے پر ہی ہوم پیج یہ حصہ دکھاتا ہے — ویب سائٹ کوئی بھی اعداد، شمار یا رائے خود بناتی نہیں۔ خالی رہنے دینے پر یہ حصہ چھپا رہے گا۔"
+
+#: inc/settings.php:881
+msgid "One fact per line, and only facts you can prove — for example how long you have been in business, which brands you are authorised for, or the warranty you give on fitted parts."
+msgstr "ہر سطر ایک ایسی بات جو آپ ثابت کر سکیں — مثلاً آپ کتنے عرصے سے کاروبار میں ہیں، کن برانڈز کے مجاز اہل ہیں، یا لگائی ہوئی پرٹس پر کیا وارنٹی دیتے ہیں۔"
+
+#: inc/settings.php:893
+msgid "One review per line, written as: Review text — Customer name (an em dash separates the two). Paste only reviews customers have really given you."
+msgstr "ہر سطر ایک رائے، اس طرح لکھیں: رائے کا متن — گاہک کا نام (درمیان میں ایم ڈیش ہوتا ہے)۔ صرف واقعی ملنے والی رائے ہی یہاں پیسٹ کریں۔"
+
+#: inc/settings.php:905
+msgid "Include the country code, e.g. 923079492059. Local format (0307-9492059) is fixed automatically."
+msgstr ""
+
+#: inc/settings.php:928
+msgid "Shown on Urdu pages. Leave as-is if you are not sure."
+msgstr ""
+
+#: inc/setup.php:104
+msgid "Browse every spare part we keep, search instantly, or filter by category. Tap WhatsApp on any product for today’s price and availability."
+msgstr "ہمارے پاس موجود ہر پرٹس براؤز کریں، فوری تلاش کریں، یا زمرے کے حساب سے چنیں۔ آج کی قیمت اور دستیابی جاننے کے لیے کسی بھی پروڈکٹ پر واٹس اپ دبائیں۔"
+
+#: inc/setup.php:116
+msgid "Genuine and compatible spare parts in the %s category. Use the search above or tap WhatsApp to ask about a part."
+msgstr "%s زمرے میں اصل اور موزع پرٹس۔ پرٹس کے بارے میں جاننے کے لیے اوپر تلاش کریں یا واٹس اپ دبائیں۔"
+
+#: inc/setup.php:123
+msgid "Repairing Services"
+msgstr "مرمت کی خدمات"
+
+#: inc/setup.php:129
+msgid "Contact Us"
+msgstr "رابطہ کریں"
+
+#: inc/setup.php:143
+msgid "TANVEER TRADERS supplies spare parts and repair services for air conditioners, refrigerators, washing machines, microwaves, water dispensers, geysers and general household electrical appliances."
+msgstr "TANVEER TRADERS ایئر کنڈیشنن، ریفریجیٹر، واشنگ مشین، مائیکروویو، واسپنسر، جیسر اور عام گھریلو برقی آلات کے پرٹس اور مرمت کی خدمات فراہم کرتا ہے۔"
+
+#: inc/setup.php:144
+msgid "Whether you need a single PCB, a thermostat, a fan motor or a technician at your door, we keep the common parts in stock and source the rest quickly. Every job is quoted before it starts."
+msgstr "آپ کو صرف ایک پی سی بی، تھرموسٹیٹ، فین موٹر یا گھر آنے والا ٹیکنیشن چاہے — عام پرٹس ہمارے پاس ہمیشہ دستیاب ہیں اور باقی جلد منگوا لیے جاتے ہیں۔ ہر کام شروع ہونے سے پہلے قیمت بتائی جاتی ہے۔"
+
+#: inc/setup.php:145
+msgid "Why people call us"
+msgstr "لوگ ہمیں کیوں کال کرتے ہیں"
+
+#: inc/setup.php:147
+msgid "Genuine and compatible spare parts for all major brands"
+msgstr "تمام بڑے برانڈز کے لیے اصل اور موزع پرٹس"
+
+#: inc/setup.php:148
+msgid "Fair, upfront prices — no surprise charges"
+msgstr "مناسب اور پہلے بتائی ہوئی قیمتیں — کوئی اچانک چارج نہیں"
+
+#: inc/setup.php:149
+msgid "Experienced technicians for on-site repairing"
+msgstr "محلِ وقعت مرمت کے تجربہ کار ٹیکنیشن"
+
+#: inc/setup.php:150
+msgid "Fast WhatsApp replies with price and availability"
+msgstr "قیمت اور دستیابی کے ساتھ تیز واٹس اپ جوابات"
+
+#: inc/setup.php:160
+msgid "Tap \"Book Service\" on any service below and the details will be sent to us on WhatsApp."
+msgstr "نیچے دی گئی کسی بھی سروس پر \"سروس بک کریں\" دبائیں، تفصیلات واٹس اپ پر ہمیں بھیج دی جائیں گی۔"
+
+#: inc/setup.php:23
+msgid "AC Installation & Uninstallation"
+msgstr "ایسی انسٹالیشن اور ان انسٹالیشن"
+
+#: inc/setup.php:24
+msgid "Wall-mounted, floor-standing and ducted units — safe fitting, correct piping and clean removal."
+msgstr "وال ماؤنڈ، فلور اسٹینڈنگ اور ڈکٹڈ یونٹس — محفوظ فٹنگ، درست پائپنگ اور صاف نکالنا۔"
+
+#: inc/setup.php:27
+msgid "AC Gas Charging & Leak Repair"
+msgstr "ایسی گیس چارجنگ اور لیک مرمت"
+
+#: inc/setup.php:28
+msgid "Leak detection, gas top-up (R22 / R410A / R32) and cooling performance testing."
+msgstr "لیک کی نشاندہی، گیس ڈیل (R22 / R410A / R32) اور کولنگ کارکردگی کا ٹیسٹ۔"
+
+#: inc/setup.php:31
+msgid "AC PCB, Compressor & Electrical Repair"
+msgstr "ایسی پی سی بی، کمپریسر اور برقی مرمت"
+
+#: inc/setup.php:32
+msgid "Control boards, PCBs, capacitors, contactors, compressors and wiring faults."
+msgstr "کنٹرول بورڈز، پی سی بی، کیپیسٹر، کنٹیکٹر، کمپریسر اور وائرنگ کی خرابیاں۔"
+
+#: inc/setup.php:35
+msgid "Refrigerator & Deep Freezer Repair"
+msgstr "ریفریجیٹر اور ڈیپ فریزر مرمت"
+
+#: inc/setup.php:36
+msgid "Not cooling, ice build-up, leaking, noisy compressor, thermostat and gasket problems."
+msgstr "ٹھنڈ نہ ہونا، برف جمع ہونا، پانی گرنا، شور والا کمپریسر، تھرموسٹیٹ اور گاسکٹ کے مسائل۔"
+
+#: inc/setup.php:39
+msgid "Automatic Washing Machine Repair"
+msgstr "آٹومیٹک واشنگ مشین مرمت"
+
+#: inc/setup.php:40
+msgid "Drain and inlet faults, timers, door locks, spin problems and drum bearings."
+msgstr "ڈرین اور ان لیٹ کی خرابیاں، ٹائمر، ڈور لاک، اسپن مسائل اور ڈرم بیئرنگز۔"
+
+#: inc/setup.php:43
+msgid "Microwave Oven Repair"
+msgstr "مائیکروویو اوون مرمت"
+
+#: inc/setup.php:44
+msgid "No heat, sparking, turntable and door switch faults, fuse and magnetron replacement."
+msgstr "گرمی نہ ہونا، چنگاری آنا، ٹرن ٹیبل اور ڈور سوئچ کی خرابیاں، فیوز اور میگنیٹرون کی تبدیلی۔"
+
+#: inc/setup.php:453
+msgid "Setup complete: %1$d pages, %2$d new categories, menu #%3$d created. Visit your site to check it."
+msgstr ""
+
+#: inc/setup.php:47
+msgid "Water Dispenser & Geyser Repair"
+msgstr "واٹر ڈسپنسر اور جیسر مرمت"
+
+#: inc/setup.php:472
+msgid "[DEMO] 1.5 HP AC Outdoor Fan Motor"
+msgstr "[DEMO] 1.5 ہی پی ایسی آؤٹڈور فین موٹر"
+
+#: inc/setup.php:473
+msgid "[DEMO] Universal AC PCB Control Board"
+msgstr "[DEMO] یونیورسل ایسی پی سی بی کنٹرول بورڈ"
+
+#: inc/setup.php:474
+msgid "[DEMO] R410A Refrigerant Gas - 1kg"
+msgstr "[DEMO] R410A ریفرجرنٹ گیس - 1 کلو"
+
+#: inc/setup.php:477
+msgid "[DEMO] Refrigerator Thermostat (Universal)"
+msgstr "[DEMO] ریفریجیٹر تھرموسٹیٹ (یونیورسل)"
+
+#: inc/setup.php:478
+msgid "[DEMO] Deep Freezer Compressor 1/3 HP"
+msgstr "[DEMO] ڈیپ فریزر کمپریسر 1/3 ہی پی"
+
+#: inc/setup.php:479
+msgid "[DEMO] Fridge Door Gasket - Double Door"
+msgstr "[DEMO] فریج ڈور گاسکٹ - ڈبل ڈور"
+
+#: inc/setup.php:48
+msgid "Cooling and heating faults, thermostats, elements, ignition and gas safety checks."
+msgstr "کولنگ اور ہیٹنگ کی خرابیاں، تھرموسٹیٹ، ہیٹنگ ایلیمنٹس، اگنشن اور گیس سیفٹی چیک۔"
+
+#: inc/setup.php:482
+msgid "[DEMO] 16A Heavy Duty Power Socket"
+msgstr "[DEMO] 16A ہیوی ڈیوٹی پاور ساکٹ"
+
+#: inc/setup.php:483
+msgid "[DEMO] Ceiling Fan Capacitor - 2.5 MFD"
+msgstr "[DEMO] چھت فین کیپیسٹر - 2.5 ایم ایف ڈی"
+
+#: inc/setup.php:484
+msgid "[DEMO] MCB 32A Double Pole"
+msgstr "[DEMO] ایم سی بی 32A ڈبل پول"
+
+#: inc/setup.php:487
+msgid "[DEMO] Automatic Washer Drain Pump"
+msgstr "[DEMO] آٹومیٹک واشر ڈرین پمپ"
+
+#: inc/setup.php:488
+msgid "[DEMO] Auto Wash Timer - 8 Pin"
+msgstr "[DEMO] آٹو واش ٹائمر - 8 پن"
+
+#: inc/setup.php:489
+msgid "[DEMO] Washing Machine Inlet Valve"
+msgstr "[DEMO] واشنگ مشین ان لیٹ والو"
+
+#: inc/setup.php:492
+msgid "[DEMO] Microwave Magnetron 1000W"
+msgstr "[DEMO] مائیکروویو میگنیٹرون 1000W"
+
+#: inc/setup.php:493
+msgid "[DEMO] Microwave Door Switch Set (3 pcs)"
+msgstr "[DEMO] مائیکروویو ڈور سوئچ سیٹ (3 پیس)"
+
+#: inc/setup.php:494
+msgid "[DEMO] Oven Turntable Motor"
+msgstr "[DEMO] اوون ٹرن ٹیبل موٹر"
+
+#: inc/setup.php:497
+msgid "[DEMO] Water Dispenser Cooling Compressor"
+msgstr "[DEMO] واٹر ڈسپنسر کولنگ کمپریسر"
+
+#: inc/setup.php:498
+msgid "[DEMO] Water Dispenser Faucet Tap (Pair)"
+msgstr "[DEMO] واٹر ڈسپنسر فاوچیٹ ٹیپ (جوڑا)"
+
+#: inc/setup.php:499
+msgid "[DEMO] Dispenser Thermostat"
+msgstr "[DEMO] ڈسپنسر تھرموسٹیٹ"
+
+#: inc/setup.php:502
+msgid "[DEMO] Geyser Heating Element 2000W"
+msgstr "[DEMO] جیسر ہیٹنگ ایلیمنٹ 2000W"
+
+#: inc/setup.php:503
+msgid "[DEMO] Gas Geyser Ignition Coil"
+msgstr "[DEMO] گیس جیسر اگنشن کوائل"
+
+#: inc/setup.php:504
+msgid "[DEMO] Adjustable Geyser Thermostat"
+msgstr "[DEMO] ایڈجسٹیبل جیسر تھرموسٹیٹ"
+
+#: inc/setup.php:51
+msgid "Electric Fan, Motor & Wiring Repair"
+msgstr "الیکٹرک فین، موٹر اور وائرنگ مرمت"
+
+#: inc/setup.php:52
+msgid "Ceiling and pedestal fans, motor winding, regulators, switches and house wiring faults."
+msgstr "چھت اور پیڈسٹل فین، موٹر وائنڈنگ، ریگولیٹرز، سوئچ اور گھر کی وائرنگ کی خرابیاں۔"
+
+#: inc/setup.php:55
+msgid "On-site Appliance Diagnostics & Parts Fitting"
+msgstr "محلِ وقعت آلات کی تشخیص اور پرٹس کی فٹنگ"
+
+#: inc/setup.php:56
+msgid "We come to you, diagnose the fault, quote first, then fit genuine or compatible parts."
+msgstr "ہم آپ کے پاس آتے ہیں، خرابی پہچانتے ہیں، پہلے قیمت بتاتے ہیں، پھر اصل یا موزع پرٹس لگاتے ہیں۔"
+
+#: inc/setup.php:574
+msgid "Demo picture: %s"
+msgstr "ڈیمو تصویر: %s"
+
+#: inc/setup.php:631
+msgid "DEMO ITEM - created by the setup tool. Delete it when you add your real product."
+msgstr "ڈیمو آئٹم — سیٹ اپ ٹول سے بنایا گیا۔ اپنا اصلی پروڈکٹ شامل کرنے پر اسے حذف کر دیں۔"
+
+#: inc/setup.php:635
+msgid "This is sample content for the %s category. Replace the picture, price and specifications with your own."
+msgstr "یہ %s زمرے کا نمونہ مواد ہے۔ تصویر، قیمت اور تفصیلات کو اپنی بدل دیں۔"
+
+#: inc/setup.php:731
+#: inc/setup.php:732
+msgid "Setup"
+msgstr ""
+
+#: inc/setup.php:752
+msgid "Tanveer Traders - site setup"
+msgstr ""
+
+#: inc/setup.php:755
+msgid "Everything on this page is safe to run more than once."
+msgstr ""
+
+#: inc/setup.php:758
+msgid "Step 1: pages and menu"
+msgstr ""
+
+#: inc/setup.php:760
+msgid "Creates Home, About Us, All Products, the seven category pages, Repairing Services and Contact Us, builds the main menu and makes Home your front page."
+msgstr ""
+
+#: inc/setup.php:765
+msgid "Create pages and menu"
+msgstr ""
+
+#: inc/setup.php:768
+msgid "Step 2: demo products"
+msgstr ""
+
+#: inc/setup.php:773
+msgid "You currently have %d published products."
+msgstr ""
+
+#: inc/setup.php:777
+msgid "Adds three sample products to each category with placeholder pictures. They all start with [DEMO] so you can recognise and delete them."
+msgstr ""
+
+#: inc/setup.php:782
+msgid "Add demo products"
+msgstr ""
+
+#: inc/setup.php:792
+msgid "Demo products exist on this site - look for the red DEMO tag in the product list."
+msgstr ""
+
+#: inc/setup.php:795
+msgid "Step 3: business & WhatsApp settings"
+msgstr ""
+
+#: inc/setup.php:797
+msgid "Your phone number, address, Google Map, business hours and the WhatsApp number and messages are all edited on one page:"
+msgstr ""
+
+#: inc/setup.php:801
+msgid "Open Settings → Tanveer Traders"
+msgstr ""
+
+#: inc/setup.php:805
+msgid "After setup"
+msgstr ""
+
+#: inc/setup.php:807
+msgid "Install Polylang, then add Urdu and translate the pages with Polylang."
+msgstr ""
+
+#: inc/setup.php:808
+msgid "Open Settings → Tanveer Traders to check the address, map and phone number."
+msgstr ""
+
+#: inc/setup.php:809
+msgid "Delete the demo products once your real products are in."
+msgstr ""
+
+#: inc/setup.php:842
+msgid "%d demo products created."
+msgstr ""
+
+#: inc/setup.php:90
+msgid "Home"
+msgstr "ہوم"
+
+#: inc/setup.php:96
+msgid "About Us"
+msgstr "ہمارے بارے میں"
+
+#: inc/template-tags.php:271
+#: inc/template-tags.php:535
+msgid "Call for price"
+msgstr "قیمت کے لیے کال کریں"
+
+#: inc/template-tags.php:291
+msgid "Details"
+msgstr "تفصیلات"
+
+#: inc/template-tags.php:319
+msgid "No products found yet. Check back soon — or message us on WhatsApp and we will source it for you."
+msgstr "ابھی کوئی پروڈکٹ نہیں ملی۔ جلد دوبارہ چیک کریں — یا واٹس اپ پر پیغام بھیجیں، ہم آپ کے لیے منگوا دیں گے۔"
+
+#: inc/template-tags.php:355
+msgid "&larr; Previous"
+msgstr "← پچھلا"
+
+#: inc/template-tags.php:356
+msgid "Next &rarr;"
+msgstr "اگلا →"
+
+#: inc/template-tags.php:501
+msgid "Show picture %d"
+msgstr "تصویر %d دکھائیں"
+
+#: inc/template-tags.php:547
+msgid "Ask about this product on WhatsApp"
+msgstr "واٹس اپ پر اس پروڈکٹ کے بارے میں پوچھیں"
+
+#: inc/template-tags.php:550
+msgid "All products"
+msgstr "تمام مصنوعات"
+
+#: inc/template-tags.php:555
+msgid "Short specifications"
+msgstr "مختصر تفصیلات"
+
+#: inc/template-tags.php:611
+msgid "Related products"
+msgstr "متعلقہ پروڈکٹس"
+
+#: inc/template-tags.php:643
+msgid "Quick contact"
+msgstr "فوری رابطہ"
+
+#: inc/template-tags.php:651
+msgid "Call"
+msgstr "کال کریں"
+
+#: inc/template-tags.php:96
+msgid "Rs. %s"
+msgstr "روپے %s"
+
+#: inc/whatsapp.php:230
+msgid "a repair service"
+msgstr "مرمت کی سروس"
+
+#: inc/whatsapp.php:242
+msgid "ہیلو تنویر ٹریڈرز، میں %s کی سروس بک کرنا چاہتا ہوں۔ براہ کرم وقت اور چارجز بتائیں۔"
+msgstr "ہیلو تنویر ٹریڈرز، میں %s کی سروس بک کرنا چاہتا ہوں۔ براہ کرم وقت اور چارجز بتائیں۔"
+
+#: inc/whatsapp.php:245
+msgid "سروس بک کریں"
+msgstr "سروس بک کریں"
+
+#: inc/whatsapp.php:249
+msgid "Hello Tanveer Traders, I would like to book a service: %s. Please share the timing and charges."
+msgstr "ہیلو تنویر ٹریڈرز، میں %s کی سروس بک کرنا چاہتا ہوں۔ براہ کرم وقت اور چارجز بتائیں۔"
+
+#: inc/whatsapp.php:252
+msgid "Book Service"
+msgstr "سروس بک کریں"
+
+#: tt-products.php:102
+msgid "TT Products:"
+msgstr ""
+
+#: tt-products.php:103
+msgid "another plugin has already registered the \"product\" post type, so TT Products is standing down. Deactivate that plugin if you want TT Products to manage the catalogue."
+msgstr ""
+
+#: tt-products.php:92
+msgid "Do not install WooCommerce:"
+msgstr ""
+
+#: tt-products.php:93
+msgid "this website already sells and displays products with TT Products. WooCommerce would take over the product pages and break the site (and it is too large for this hosting plan). Please delete the WooCommerce plugin if it is installed."
+msgstr ""
+

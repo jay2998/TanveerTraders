@@ -1,0 +1,428 @@
+# Copyright (C) 2026 Tanveer Traders
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tanveer Traders 1.0.0\n"
+"Report-Msgid-Bugs-To: https://tanveertraders.pk/\n"
+"Last-Translator: Tanveer Traders\n"
+"Language: ur\n"
+"Language-Team: Urdu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tt i18n-extract\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tanveer-traders\n"
+
+#: 404.php:14
+msgid "Page not found"
+msgstr "صفحہ نہیں ملی"
+
+#: 404.php:16
+msgid "The page you are looking for has moved or does not exist. Search for the part or service you need:"
+msgstr "آپ جس صفحہ کو تلاش کر رہے ہیں وہ منتقل ہو چکا ہے یا موجود نہیں ہے۔ اپنے ضروری پارٹ یا سروس کی تلاش کریں:"
+
+#: 404.php:22
+#: front-page.php:338
+msgid "Chat on WhatsApp"
+msgstr "واٹس ایپ پر بات کریں"
+
+#: 404.php:23
+msgid "Back to Home"
+msgstr "ہوم پر واپس جائیں"
+
+#: 404.php:25
+msgid "Spare Parts"
+msgstr "سپیئر پارٹس"
+
+#: 404.php:31
+msgid "Popular pages"
+msgstr "مقبول صفحات"
+
+#: 404.php:34
+msgid "Home"
+msgstr "ہوم"
+
+#: 404.php:35
+msgid "Repairing services"
+msgstr "مرمت کی خدمات"
+
+#: 404.php:36
+msgid "Spare parts"
+msgstr "سپیئر پارٹس"
+
+#: archive-product.php:16
+msgid "All Products"
+msgstr "تمام مصنوعات"
+
+#: archive-product.php:19
+msgid "Back to home"
+msgstr "ہوم پر واپس جائیں"
+
+#: archive-product.php:33
+#: search.php:72
+msgid "View details"
+msgstr "تفصیلات دیکھیں"
+
+#: archive-product.php:40
+msgid "No products found"
+msgstr "کوئی مصنوعات نہیں ملیں"
+
+#: archive-product.php:45
+msgid "Call us on %s and we will source the part for you."
+msgstr "ہمیں %s پر کال کریں، ہم آپ کے لیے پارٹ تلاش کر دیں گے۔"
+
+#: footer.php:105
+msgid "Quick contact"
+msgstr "فوری رابطہ"
+
+#: footer.php:35
+msgid "Opening hours"
+msgstr "اوقات کار"
+
+#: footer.php:50
+msgid "Quick Links"
+msgstr "فوری لنکس"
+
+#: footer.php:73
+msgid "Contact"
+msgstr "رابطہ"
+
+#: footer.php:79
+#: footer.php:112
+msgid "WhatsApp"
+msgstr "واٹس ایپ"
+
+#: footer.php:84
+msgid "View on Google Maps"
+msgstr "گوگل میپ پر دیکھیں"
+
+#: footer.php:96
+msgid "All rights reserved."
+msgstr "جملہ حقوق محفوظ ہیں۔"
+
+#: footer.php:97
+msgid "AC • Refrigeration • Electrical • Home Appliance"
+msgstr "ای سی • ریفریجیشن • الیکٹرکل • گھریلو آلات"
+
+#: front-page.php:102
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s پروڈکٹ"
+msgstr[1] "%s پروڈکٹس"
+
+#: front-page.php:134
+msgid "Featured Products"
+msgstr "نمایاں مصنوعات"
+
+#: front-page.php:135
+msgid "Fresh stock for you"
+msgstr "آپ کے لیے تازہ اسٹاک"
+
+#: front-page.php:138
+msgid "View all products"
+msgstr "تمام مصنوعات دیکھیں"
+
+#: front-page.php:151
+msgid "Repairing Services"
+msgstr "مرمت کی خدمات"
+
+#: front-page.php:152
+msgid "Nine services, one call"
+msgstr "نو خدمات، ایک کال"
+
+#: front-page.php:153
+msgid "Book any service on WhatsApp — we reply with timing and charges."
+msgstr "واٹس ایپ پر کوئی بھی سروس بک کریں - ہم وقت اور چارجز کا جواب دیتے ہیں۔"
+
+#: front-page.php:164
+msgid "Book Service"
+msgstr "سروس بک کریں"
+
+#: front-page.php:177
+msgid "View all services"
+msgstr "تمام خدمات دیکھیں"
+
+#: front-page.php:190
+msgid "Appliance broken? We come to you and fix it."
+msgstr "کوئی اپلائینس خراب ہے؟ ہم آپ کی جگہ پر آ کر اسے ٹھیک کرتے ہیں۔"
+
+#: front-page.php:191
+msgid "AC, fridge, washing machine, microwave, dispenser and geyser repairs — quoted before the work starts."
+msgstr "ایسی، فریج، واشنگ مشین، مائیکروویو، ڈسپینسر اور گیسر کی مرمت — کام شروع سے پہلے قیمت بتائی جاتی ہے۔"
+
+#: front-page.php:194
+msgid "Book a Repair"
+msgstr "مرمت بک کریں"
+
+#: front-page.php:205
+msgid "Why Choose Us"
+msgstr "ہمیں کیوں منتخب کریں"
+
+#: front-page.php:206
+msgid "Parts you can trust, service you can verify"
+msgstr "قابل اعتماد پارٹس، قابل تصدیق سروس"
+
+#: front-page.php:213
+msgid "Genuine & compatible parts"
+msgstr "اصل اور مطابقت پارٹس"
+
+#: front-page.php:214
+msgid "Original and tested compatible spares for every major brand."
+msgstr "ہر بڑی برانڈ کے لیے اصل اور ٹیسٹ شدہ مطابقت پارٹس۔"
+
+#: front-page.php:22
+#: functions.php:1492
+msgid "Spare Parts & Repairing Services"
+msgstr "سپیئر پارٹس اور مرمت کی خدمات"
+
+#: front-page.php:220
+msgid "Fair, upfront prices"
+msgstr "مناسب اور پہلے سے طے شدہ قیمتیں"
+
+#: front-page.php:221
+msgid "You get the price before the work starts — no surprises afterwards."
+msgstr "کام شروع ہونے سے پہلے آپ کو قیمت معلوم ہو جاتی ہے - بعد میں کوئی حیرانی نہیں۔"
+
+#: front-page.php:227
+msgid "Experienced technicians"
+msgstr "تجربہ کار ٹیکنیشن"
+
+#: front-page.php:228
+msgid "Years of hands-on repair work on AC, refrigerators and appliances."
+msgstr "ای سی، ریفریجیٹر اور آلات پر سالوں کا عملی تجربہ۔"
+
+#: front-page.php:234
+msgid "On-site service"
+msgstr "آپ کی جگہ پر سروس"
+
+#: front-page.php:235
+msgid "We come to your home or shop and diagnose the fault in front of you."
+msgstr "ہم آپ کے گھر یا دکان پر آتے ہیں اور آپ کی موجودگی میں خرابی کی تشخیص کرتے ہیں۔"
+
+#: front-page.php:241
+msgid "All major brands"
+msgstr "تمام بڑی برانڈز"
+
+#: front-page.php:242
+msgid "Dawlance, Haier, Orient, Pel, Kenwood, Gree, Midea, Panasonic and more."
+msgstr "ڈالنس، ہائر، اورینٹ، پیل، کین وڈ، گری، میڈیا، پاناسونیک اور مزید۔"
+
+#: front-page.php:248
+msgid "Fast WhatsApp replies"
+msgstr "فوری واٹس ایپ جوابات"
+
+#: front-page.php:249
+msgid "Send a photo of the part and get price and availability quickly."
+msgstr "پارٹ کی تصویر بھیجیں اور فوری طور پر قیمت اور دستیابی حاصل کریں۔"
+
+#: front-page.php:26
+msgid "Air conditioner, refrigerator, electrical and home appliance spare parts — plus honest, on-site repairing services by experienced technicians."
+msgstr "ای سی، ریفریجیٹر، الیکٹرکل اور گھریلو آلات کے سپیئر پارٹس - ساتھ ہی تجربہ کار ٹیکنیشنز کی ایماندارانہ اور آپ کی جگہ پر مرمت کی خدمات۔"
+
+#: front-page.php:266
+msgid "Proof, not promises"
+msgstr "ثبوت، وعدے نہیں"
+
+#: front-page.php:267
+msgid "What we can stand behind"
+msgstr "جو ہم ثابت کر سکتے ہیں"
+
+#: front-page.php:303
+msgid "Find Us"
+msgstr "ہمیں تلاش کریں"
+
+#: front-page.php:304
+msgid "Our shop on the map"
+msgstr "نقشے پر ہماری دکان"
+
+#: front-page.php:31
+msgid "WhatsApp Us"
+msgstr "ہمیں واٹس ایپ کریں"
+
+#: front-page.php:312
+msgid "Map to Tanveer Traders"
+msgstr "تنویر ٹریڈرز کا نقشہ"
+
+#: front-page.php:322
+msgid "Open in Google Maps"
+msgstr "گوگل میپ میں کھولیں"
+
+#: front-page.php:333
+msgid "Need a part or a technician today?"
+msgstr "آج کوئی پارٹ یا ٹیکنیشن چاہیے؟"
+
+#: front-page.php:334
+msgid "Send us the model number or a photo — we reply with price and availability."
+msgstr "ہمیں ماڈل نمبر یا تصویر بھیجیں - ہم قیمت اور دستیابی کا جواب دیتے ہیں۔"
+
+#: front-page.php:34
+msgid "Browse Parts"
+msgstr "پارٹس دیکھیں"
+
+#: front-page.php:37
+msgid "Genuine spare parts"
+msgstr "اصل سپیئر پارٹس"
+
+#: front-page.php:38
+msgid "On-site repairing"
+msgstr "آپ کی جگہ پر مرمت"
+
+#: front-page.php:39
+msgid "Fair, upfront estimates"
+msgstr "مناسب اور پہلے سے تخمینہ"
+
+#: front-page.php:48
+msgid "Shop by Category"
+msgstr "کیٹیگری کے حساب سے خریداری"
+
+#: front-page.php:49
+msgid "Find the part you need"
+msgstr "اپنا ضروری پارٹ تلاش کریں"
+
+#: front-page.php:50
+msgid "Seven categories covering every appliance we stock."
+msgstr "سات کیٹیگریز جن میں ہمارے تمام آلات شامل ہیں۔"
+
+#: functions.php:1091
+msgid "Products"
+msgstr "پروڈکٹس"
+
+#: functions.php:1315
+msgid "Search results for \"%s\" - spare parts and repairing services at Tanveer Traders."
+msgstr "\"%s\" کے تلاش کے نتائج - تنویر ٹریڈرز پر سپیئر پارٹس اور مرمت کی خدمات۔"
+
+#: functions.php:160
+msgid "Footer Widgets"
+msgstr "فوٹر وڈجٹس"
+
+#: functions.php:162
+msgid "Shown in the footer when active."
+msgstr "فعال ہونے پر فوٹر میں دکھایا جاتا ہے۔"
+
+#: functions.php:457
+msgid "Language"
+msgstr "زبان"
+
+#: functions.php:568
+msgid "Home page"
+msgstr "ہوم پیج"
+
+#: functions.php:569
+msgid "Picture behind the welcome text on the home page."
+msgstr "ہوم پیج پر خوش آمدید کے متن کے پیچھے تصویر۔"
+
+#: functions.php:587
+msgid "Hero background photo"
+msgstr "ہیرو بیک گراؤنڈ فوٹو"
+
+#: functions.php:588
+msgid "Shown behind the welcome text with a dark overlay so the text stays readable. Upload your own picture to replace the bundled workshop photo."
+msgstr "خوش آمدید کے متن کے پیچھے تاریک اوورلے کے ساتھ دکھائی جاتی ہے تاکہ متن پڑھنے میں آسان رہے۔ شامل کردہ ورکشاپ کی تصویر کی جگہ اپنی تصویر اپ لوڈ کریں۔"
+
+#: functions.php:85
+msgid "Primary Menu"
+msgstr "بنیادی مینو"
+
+#: functions.php:86
+msgid "Footer Menu"
+msgstr "فوٹر مینو"
+
+#: functions.php:920
+msgid "Search for:"
+msgstr "تلاش کریں:"
+
+#: functions.php:922
+msgid "Search spare parts & services"
+msgstr "سپیئر پارٹس اور خدمات تلاش کریں"
+
+#: functions.php:923
+msgid "Search"
+msgstr "تلاش"
+
+#: header.php:23
+msgid "Skip to content"
+msgstr "مواد پر براہ راست جائیں"
+
+#: header.php:83
+msgid "Primary"
+msgstr "بنیادی"
+
+#: header.php:99
+msgid "Menu"
+msgstr "مینو"
+
+#: index.php:24
+msgid "Latest Posts"
+msgstr "تازہ ترین پوسٹس"
+
+#: index.php:53
+msgid "Read more"
+msgstr "مزید پڑھیں"
+
+#: index.php:58
+msgid "Posts"
+msgstr "پوسٹس"
+
+#: index.php:64
+msgid "Nothing found"
+msgstr "کچھ نہیں ملا"
+
+#: index.php:65
+msgid "Try a different search term."
+msgstr "کوئی اور الفاظ آزمائیں۔"
+
+#: page.php:32
+msgid "Pages:"
+msgstr "صفحات:"
+
+#: search.php:24
+msgid "Search results for: %s"
+msgstr "تلاش کے نتائج: %s"
+
+#: search.php:33
+msgid "%s result found"
+msgid_plural "%s results found"
+msgstr[0] "%s نتیجہ ملا"
+msgstr[1] "%s نتائج ملے"
+
+#: search.php:77
+msgid "Search results"
+msgstr "تلاش کے نتائج"
+
+#: search.php:84
+msgid "No results matched your search."
+msgstr "آپ کی تلاش سے ملتا جلتا کوئی نتیجہ نہیں ملا۔"
+
+#: search.php:85
+msgid "Check the spelling, or try one of the popular searches below."
+msgstr "ہجے چیک کریں، یا نیچے دی گئی مقبول تلاش میں سے کوئی آزمائیں۔"
+
+#: search.php:88
+msgid "AC gas"
+msgstr "ای سی گیس"
+
+#: search.php:89
+msgid "Refrigerator"
+msgstr "ریفریجیٹر"
+
+#: search.php:90
+msgid "Thermostat"
+msgstr "تھرموسٹیٹ"
+
+#: search.php:91
+msgid "PCB"
+msgstr "پی سی بی"
+
+#: single-product.php:34
+msgid "Back to all spare parts"
+msgstr "تمام سپیئر پارٹس پر واپس جائیں"
+
+#: taxonomy-product_cat.php:24
+msgid "All products"
+msgstr "تمام مصنوعات"
+
+#: taxonomy-product_cat.php:33
+msgid "Products in this category will appear here."
+msgstr "اس کیٹیگری کی مصنوعات یہاں ظاہر ہوں گی۔"
+
